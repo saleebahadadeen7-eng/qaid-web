@@ -27,7 +27,7 @@ jobs:
           set -e
           cat qaid.xz.b64.* > qaid.xz.b64
           base64 -d qaid.xz.b64 > qaid.xz
-          echo "d64dcb04707b1774e4c60e0d2e31afff489f3fbfb1413d05e5e2afc20e1c0e17  qaid.xz" | sha256sum -c -
+          echo "6e19f32135bc965431e8c9e755c142c0e5a56a215c49b4fc737b8d7bf57cfea1  qaid.xz" | sha256sum -c -
           mkdir _site
           tar -xJf qaid.xz -C _site
           ls -la _site
